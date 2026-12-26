@@ -270,7 +270,7 @@
 
       .projects-grid {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: 1fr;
         gap: 14px;
       }
 
@@ -402,7 +402,6 @@
       <span class="toolbar-note">Веб-версия резюме · оптимизирована для печати в PDF (A4)</span>
       <div class="toolbar-actions">
         <a class="btn" href="https://github.com/7cout" target="_blank" rel="noopener">GitHub: @7cout</a>
-        <a class="btn" href="https://starter.7cout.ru" target="_blank" rel="noopener">Live-демо: starter.7cout.ru</a>
         <button class="btn btn-primary" type="button" onclick="window.print()">Скачать / Печать PDF</button>
       </div>
     </div>
@@ -417,7 +416,6 @@
         <div class="contacts">
           <a href="mailto:anton.demagin@yandex.ru">anton.demagin@yandex.ru</a>
           <a href="https://github.com/7cout" target="_blank" rel="noopener">github.com/7cout</a>
-          <a href="https://starter.7cout.ru" target="_blank" rel="noopener">starter.7cout.ru</a>
         </div>
       </header>
 
@@ -513,17 +511,17 @@
       </section>
 
       <section>
-        <h2>Пет-проекты (GitHub)</h2>
+        <h2>Пет-проект (GitHub)</h2>
         <div class="projects-grid">
           <article class="project-card">
             <div class="project-head">
-              <h3 class="project-name">MiniSSP (Go · RTB-аукцион)</h3>
+              <h3 class="project-name">MiniSSP (Go · RTB-платформа рекламных аукционов)</h3>
               <div class="project-links">
-                <a href="https://github.com/7cout/minissp" target="_blank" rel="noopener">GitHub →</a>
+                <a href="https://github.com/7cout/minissp" target="_blank" rel="noopener">github.com/7cout/minissp →</a>
               </div>
             </div>
             <p class="project-desc">
-              Учебная SSP-платформа рекламных аукционов из 3 gRPC-сервисов (SSP, DSP, Publisher): second-price аукцион с параллельным опросом биддеров, атомарные резервы на Redis + Lua, Outbox pattern в Kafka, PostgreSQL (<code>pgx/v5</code>), транзакционное списание бюджета, Prometheus + Grafana и contract-тесты.
+              Учебная SSP-платформа из 3 gRPC-сервисов (SSP, DSP, Publisher): second-price аукцион с параллельным опросом биддеров и таймаутами, идемпотентность Impression, атомарные резервы на Redis (sorted set + Lua), Outbox pattern в Kafka, PostgreSQL (<code>pgx/v5</code>) и <code>TransactionManager</code>, Prometheus + Grafana, contract-тесты и нагрузочный генератор.
             </p>
             <div class="chips">
               <span class="chip">Go</span>
@@ -531,28 +529,8 @@
               <span class="chip">PostgreSQL</span>
               <span class="chip">Redis</span>
               <span class="chip">Kafka</span>
+              <span class="chip">Prometheus / Grafana</span>
               <span class="chip">Docker</span>
-            </div>
-          </article>
-
-          <article class="project-card">
-            <div class="project-head">
-              <h3 class="project-name">vue-node-pg-starter (Fullstack)</h3>
-              <div class="project-links">
-                <a href="https://starter.7cout.ru" target="_blank" rel="noopener">Демо (HTTPS) →</a>
-                <a href="https://github.com/7cout/vue-node-pg-starter" target="_blank" rel="noopener">GitHub →</a>
-              </div>
-            </div>
-            <p class="project-desc">
-              Production-ready fullstack-шаблон в формате Single Deployment Unit: Vue 3 SPA (<code>&lt;script setup&gt;</code>, Vue Router, Tailwind CSS v4) + Express REST API с валидацией Zod, заголовками Helmet и чистым параметризованным SQL (<code>pg</code>), multi-stage Docker, ESLint, 22 автотеста Vitest, GitHub Actions CI и деплой на Ubuntu VPS за Caddy.
-            </p>
-            <div class="chips">
-              <span class="chip">Vue 3</span>
-              <span class="chip">TypeScript</span>
-              <span class="chip">Node.js / Express</span>
-              <span class="chip">PostgreSQL</span>
-              <span class="chip">Docker</span>
-              <span class="chip">CI/CD</span>
             </div>
           </article>
         </div>

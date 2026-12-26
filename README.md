@@ -50,13 +50,10 @@ IT-консалтинг: внедрение и доработка корпора
 
 ---
 
-## Пет-проекты
+## Пет-проект
 
 ### [MiniSSP](https://github.com/7cout/minissp) — Go, gRPC, PostgreSQL, Redis, Kafka
 Учебная SSP-платформа рекламных аукционов в реальном времени (3 сервиса: SSP, DSP, Publisher): second-price аукцион с параллельным опросом биддеров, идемпотентность Impression, атомарные резервы в Redis (sorted set + Lua), Outbox pattern для Kafka, `TransactionManager` на PostgreSQL (`pgx/v5`), Prometheus + Grafana, contract-тесты и нагрузочный генератор.
-
-### [vue-node-pg-starter](https://github.com/7cout/vue-node-pg-starter) ([live-демо](https://starter.7cout.ru)) — Vue 3, TypeScript, Express, PostgreSQL, Docker
-Fullstack-шаблон веб-приложения в формате Single Deployment Unit: Vue 3 SPA (`<script setup>`, Vue Router, Tailwind CSS v4) + Express 4 REST API с валидацией `zod`, заголовками `helmet` и чистым параметризованным SQL (`pg`), multi-stage `Dockerfile`, ESLint, 22 автотеста Vitest, GitHub Actions CI и деплой на Ubuntu VPS за Caddy с авто-HTTPS.
 
 ---
 
